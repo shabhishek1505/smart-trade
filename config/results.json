@@ -1,115 +1,118 @@
 {
-  "last_run": "2026-12-09T23:13:26.530396+05:30",
+  "last_run": "2026-12-10T05:16:56.946656+05:30",
   "stocks": [
     {
       "ticker": "BEL.NS",
       "display_name": "BEL",
-      "last_price": 411.7,
-      "day_change_pct": 0.6,
-      "overall_signal": "\u26aa NEUTRAL",
+      "last_price": 409.25,
+      "day_change_pct": -2.77,
+      "overall_signal": "\ud83d\udfe2 BUY SIGNAL",
       "strategy_results": {
         "rsi_ema": {
-          "signal": "WATCH",
-          "reason": "RSI 56.4 elevated, price above EMA20 (407.46) \u2014 wait for pullback",
+          "signal": "BUY",
+          "reason": "RSI 54.6 in entry zone (40\u201355) and price above EMA50 (398.67)",
           "entry_zone": [
-            407.46,
-            411.7
+            398.67,
+            409.25
           ],
-          "stop_loss": 379.22,
-          "target_1": 444.64,
-          "target_2": 473.46,
+          "stop_loss": 378.73,
+          "target_1": 441.99,
+          "target_2": 470.64,
           "indicators": {
-            "RSI (14)": 56.4,
-            "EMA 20": 407.46,
-            "EMA 50": 399.18,
-            "Price vs EMA20": "+4.24",
-            "Price vs EMA50": "+12.52"
+            "RSI (14)": 54.6,
+            "EMA 20": 407.01,
+            "EMA 50": 398.67,
+            "Price vs EMA20": "+2.24",
+            "Price vs EMA50": "+10.58"
           }
         },
         "macd": {
-          "signal": "AVOID",
-          "reason": "MACD death cross \u2014 line below signal (7.4894 < 7.6157)",
+          "signal": "WATCH",
+          "reason": "MACD above signal but histogram shrinking (0.4799) \u2014 momentum fading",
           "entry_zone": null,
-          "stop_loss": null,
-          "target_1": null,
+          "stop_loss": 388.79,
+          "target_1": 441.99,
           "target_2": null,
           "indicators": {
-            "MACD Line": 7.4894,
-            "Signal Line": 7.6157,
-            "Histogram": -0.1262,
-            "Prev Histogram": 0.4799,
-            "Crossover": "Death \u25bc"
+            "MACD Line": 8.1271,
+            "Signal Line": 7.6472,
+            "Histogram": 0.4799,
+            "Prev Histogram": 1.545,
+            "Crossover": "Golden \u25b2"
           }
         },
         "breakout": {
           "signal": "NEUTRAL",
-          "reason": "Price 12.9% below 52w high \u2014 no breakout signal",
+          "reason": "Price 13.4% below 52w high \u2014 no breakout signal",
           "entry_zone": null,
           "stop_loss": null,
           "target_1": null,
           "target_2": null,
           "indicators": {
             "52W High": 472.81,
-            "% From High": "12.9%",
-            "Today Volume": "11.4M",
-            "20D Avg Volume": "11.6M",
-            "Volume Ratio": "1.0x"
+            "% From High": "13.4%",
+            "Today Volume": "27.6M",
+            "20D Avg Volume": "11.5M",
+            "Volume Ratio": "2.4x"
           }
         }
       },
       "notes": "Defence PSU \u2014 watch for \u20b9473 breakout",
-      "run_at": "2026-12-09T23:12:19.447601+05:30",
-      "best_entry_zone": null,
-      "best_stop_loss": null,
-      "best_target_1": null,
-      "best_target_2": null,
+      "run_at": "2026-12-10T05:16:16.073335+05:30",
+      "best_entry_zone": [
+        398.67,
+        409.25
+      ],
+      "best_stop_loss": 378.73,
+      "best_target_1": 441.99,
+      "best_target_2": 470.64,
       "llm_verdict": {
         "verdict": "BULLISH",
         "confidence": "HIGH",
-        "reasoning": "While short-term technicals show minor consolidation with a MACD death cross and RSI near neutral levels at 56.4, the underlying fundamental momentum for BEL remains exceptionally strong driven by robust order books in the domestic defence sector and continuous government indigenization push. The price comfortably holds above the 20-day EMA, setting up a solid accumulation phase ahead of a potenti",
-        "market_context": "Indian defence sector continues to benefit from strong budgetary allocations, self-reliance (Atmanirbhar Bharat) policies, and consistent order inflows.",
-        "generated_at": "2026-12-09T17:42:21.022853+00:00"
+        "reasoning": "BEL remains structurally well-positioned as a premier defence PSU benefiting from strong domestic indigenisation mandates and a robust order book. While near-term momentum is consolidating with a shrinking MACD histogram, the stock holds comfortably above its 50-day EMA and sits nicely in the RSI entry zone.",
+        "market_context": "Strong capital expenditure allocation towards Indian defence modernization supports sustained long-term sector growth.",
+        "generated_at": "2026-12-09T23:46:17.339839+00:00"
       }
     },
     {
       "ticker": "CIPLA.NS",
       "display_name": "Cipla",
-      "last_price": 1487.0,
-      "day_change_pct": -0.79,
+      "last_price": 1498.9,
+      "day_change_pct": 0.73,
       "overall_signal": "\u26aa NEUTRAL",
       "strategy_results": {
         "rsi_ema": {
-          "signal": "NEUTRAL",
-          "reason": "RSI 66.3 \u2014 no clear signal",
+          "signal": "AVOID",
+          "reason": "RSI 70.9 overbought",
           "entry_zone": null,
           "stop_loss": null,
           "target_1": null,
           "target_2": null,
           "indicators": {
-            "RSI (14)": 66.3,
-            "EMA 20": 1442.4,
-            "EMA 50": 1411.83,
-            "Price vs EMA20": "+44.60",
-            "Price vs EMA50": "+75.17"
+            "RSI (14)": 70.9,
+            "EMA 20": 1437.7,
+            "EMA 50": 1408.76,
+            "Price vs EMA20": "+61.20",
+            "Price vs EMA50": "+90.14"
           }
         },
         "volume_surge": {
           "signal": "NEUTRAL",
-          "reason": "Volume 0.7x avg \u2014 no surge",
+          "reason": "Volume 0.9x avg \u2014 no surge",
           "entry_zone": null,
           "stop_loss": null,
           "target_1": null,
           "target_2": null,
           "indicators": {
-            "Today Volume": "1.4M",
+            "Today Volume": "1.8M",
             "20D Avg Volume": "2.0M",
-            "Volume Ratio": "0.7x",
-            "Day Change": "-0.79%"
+            "Volume Ratio": "0.9x",
+            "Day Change": "+0.73%"
           }
         }
       },
       "notes": "Pharma \u2014 FDA approval catalyst",
-      "run_at": "2026-12-09T23:12:25.404626+05:30",
+      "run_at": "2026-12-10T05:16:21.486693+05:30",
       "best_entry_zone": null,
       "best_stop_loss": null,
       "best_target_1": null,
@@ -117,474 +120,465 @@
       "llm_verdict": {
         "verdict": "BULLISH",
         "confidence": "MEDIUM",
-        "reasoning": "While technical indicators remain neutral with RSI at 66.3 and below-average volume, Cipla's strong fundamental momentum driven by USFDA approvals and robust domestic formulations provides a solid upward bias. The stock is consolidating near support, offering a favourable risk-reward entry for medium-term investors.",
-        "market_context": "The Indian pharmaceutical sector is benefiting from a defensive rotation and steady US regulatory approvals amid broader market volatility.",
-        "generated_at": "2026-12-09T17:42:26.650483+00:00"
+        "reasoning": "Although the RSI at 70.9 signals short-term overbought conditions and stagnant volume, the fundamental FDA approval catalyst provides strong structural tailwinds for earnings growth. Cipla's robust domestic franchise and key US product approvals outweigh the immediate technical cool-down signals.",
+        "market_context": "Indian pharmaceutical sector is benefiting from a strong US FDA approval cycle and resilient domestic demand.",
+        "generated_at": "2026-12-09T23:46:22.322759+00:00"
       }
     },
     {
       "ticker": "ETERNAL.NS",
       "display_name": "Eternal (Zomato)",
-      "last_price": 402.35,
-      "day_change_pct": 6.05,
-      "overall_signal": "\ud83d\udfe2 BUY SIGNAL",
+      "last_price": 379.4,
+      "day_change_pct": 0.11,
+      "overall_signal": "\ud83d\udfe1 WATCH",
       "strategy_results": {
         "rsi_ema": {
+          "signal": "WATCH",
+          "reason": "RSI 62.4 elevated, price above EMA20 (367.38) \u2014 wait for pullback",
+          "entry_zone": [
+            367.38,
+            379.4
+          ],
+          "stop_loss": 329.73,
+          "target_1": 409.75,
+          "target_2": 436.31,
+          "indicators": {
+            "RSI (14)": 62.4,
+            "EMA 20": 367.38,
+            "EMA 50": 350.78,
+            "Price vs EMA20": "+12.02",
+            "Price vs EMA50": "+28.62"
+          }
+        },
+        "macd": {
           "signal": "AVOID",
-          "reason": "RSI 72.1 overbought",
+          "reason": "MACD death cross \u2014 line below signal (8.9734 < 9.4124)",
           "entry_zone": null,
           "stop_loss": null,
           "target_1": null,
           "target_2": null,
           "indicators": {
-            "RSI (14)": 72.1,
-            "EMA 20": 370.71,
-            "EMA 50": 352.8,
-            "Price vs EMA20": "+31.64",
-            "Price vs EMA50": "+49.55"
-          }
-        },
-        "macd": {
-          "signal": "BUY",
-          "reason": "MACD golden cross \u2014 histogram positive (1.0209)",
-          "entry_zone": [
-            398.33,
-            402.35
-          ],
-          "stop_loss": 378.21,
-          "target_1": 434.54,
-          "target_2": 462.7,
-          "indicators": {
-            "MACD Line": 10.6885,
-            "Signal Line": 9.6676,
-            "Histogram": 1.0209,
-            "Prev Histogram": -0.439,
-            "Crossover": "Golden \u25b2"
+            "MACD Line": 8.9734,
+            "Signal Line": 9.4124,
+            "Histogram": -0.439,
+            "Prev Histogram": -0.5316,
+            "Crossover": "Death \u25bc"
           }
         },
         "bollinger": {
           "signal": "WATCH",
-          "reason": "Bollinger squeeze \u2014 bandwidth 9.98 below avg 15.13 (breakout imminent)",
+          "reason": "Bollinger squeeze \u2014 bandwidth 6.73 below avg 15.63 (breakout imminent)",
           "entry_zone": null,
-          "stop_loss": 331.95,
-          "target_1": 434.54,
-          "target_2": 462.7,
+          "stop_loss": 335.87,
+          "target_1": 409.75,
+          "target_2": 436.31,
           "indicators": {
-            "Upper Band": 390.24,
-            "Middle Band": 371.69,
-            "Lower Band": 353.13,
-            "Bandwidth": 9.98,
-            "Avg Bandwidth (20)": 15.13,
-            "RSI (14)": 72.1
+            "Upper Band": 382.18,
+            "Middle Band": 369.74,
+            "Lower Band": 357.31,
+            "Bandwidth": 6.73,
+            "Avg Bandwidth (20)": 15.63,
+            "RSI (14)": 62.4
           }
         }
       },
       "notes": "Formerly Zomato \u2014 rebranded Mar 2025. Wait for RSI < 42 before entering",
-      "run_at": "2026-12-09T23:12:30.952229+05:30",
-      "best_entry_zone": [
-        398.33,
-        402.35
-      ],
-      "best_stop_loss": 378.21,
-      "best_target_1": 434.54,
-      "best_target_2": 462.7,
+      "run_at": "2026-12-10T05:16:26.438062+05:30",
+      "best_entry_zone": null,
+      "best_stop_loss": null,
+      "best_target_1": null,
+      "best_target_2": null,
       "llm_verdict": {
         "verdict": "NEUTRAL",
         "confidence": "MEDIUM",
-        "reasoning": "While robust delivery and quick-commerce growth support a bullish fundamental outlook alongside a MACD golden cross and Bollinger squeeze, the overbought RSI of 72.1 and analyst recommendation to wait for a pullback advise against chasing the stock at current levels.",
-        "market_context": "Strong momentum in India's quick-commerce and food delivery sectors is driving aggressive institutional interest.",
-        "generated_at": "2026-12-09T17:42:42.086609+00:00"
+        "reasoning": "While Eternal (formerly Zomato) commands a dominant market share in India's rapid quick-commerce and food delivery sectors with strong growth fundamentals, conflicting technical signals\u2014such as an elevated RSI of 62 alongside a MACD death cross\u2014warrant patience. Investors should heed the analyst note to wait for a deeper pullback or Bollinger breakout confirmation before committing fresh capital.",
+        "market_context": "India's quick-commerce and discretionary consumption sectors remain high-growth, though near-term market volatility and stretched valuations urge caution.",
+        "generated_at": "2026-12-09T23:46:27.319226+00:00"
       }
     },
     {
       "ticker": "ULTRACEMCO.NS",
       "display_name": "UltraTech Cement",
-      "last_price": 12235.0,
-      "day_change_pct": -0.59,
+      "last_price": 12307.0,
+      "day_change_pct": 1.96,
       "overall_signal": "\ud83d\udfe2 BUY SIGNAL",
       "strategy_results": {
         "rsi_ema": {
           "signal": "BUY",
-          "reason": "RSI 51.6 in entry zone (40\u201355) and price above EMA50 (11896.98)",
+          "reason": "RSI 53.1 in entry zone (40\u201355) and price above EMA50 (11883.18)",
           "entry_zone": [
-            11896.98,
-            12235.0
+            11883.18,
+            12307.0
           ],
-          "stop_loss": 11302.13,
-          "target_1": 13213.8,
-          "target_2": 14070.25,
+          "stop_loss": 11289.02,
+          "target_1": 13291.56,
+          "target_2": 14153.05,
           "indicators": {
-            "RSI (14)": 51.6,
-            "EMA 20": 12255.26,
-            "EMA 50": 11896.98,
-            "Price vs EMA20": "-20.26",
-            "Price vs EMA50": "+338.02"
+            "RSI (14)": 53.1,
+            "EMA 20": 12257.39,
+            "EMA 50": 11883.18,
+            "Price vs EMA20": "+49.61",
+            "Price vs EMA50": "+423.82"
           }
         },
         "macd": {
           "signal": "AVOID",
-          "reason": "MACD death cross \u2014 line below signal (139.9055 < 242.3656)",
+          "reason": "MACD death cross \u2014 line below signal (159.0841 < 267.9806)",
           "entry_zone": null,
           "stop_loss": null,
           "target_1": null,
           "target_2": null,
           "indicators": {
-            "MACD Line": 139.9055,
-            "Signal Line": 242.3656,
-            "Histogram": -102.4601,
-            "Prev Histogram": -108.8965,
+            "MACD Line": 159.0841,
+            "Signal Line": 267.9806,
+            "Histogram": -108.8965,
+            "Prev Histogram": -121.2866,
             "Crossover": "Death \u25bc"
           }
         },
         "breakout": {
           "signal": "WATCH",
-          "reason": "Price 5.8% below 52w high \u20b912988.00 \u2014 approaching breakout zone",
+          "reason": "Price 5.2% below 52w high \u20b912988.00 \u2014 approaching breakout zone",
           "entry_zone": null,
-          "stop_loss": 11623.25,
+          "stop_loss": 11691.65,
           "target_1": 13377.64,
           "target_2": 14027.04,
           "indicators": {
             "52W High": 12988.0,
-            "% From High": "5.8%",
-            "Today Volume": "220K",
-            "20D Avg Volume": "244K",
+            "% From High": "5.2%",
+            "Today Volume": "227K",
+            "20D Avg Volume": "246K",
             "Volume Ratio": "0.9x"
           }
         },
         "bollinger": {
           "signal": "WATCH",
-          "reason": "Bollinger squeeze \u2014 bandwidth 8.72 below avg 15.89 (breakout imminent)",
+          "reason": "Bollinger squeeze \u2014 bandwidth 8.67 below avg 16.43 (breakout imminent)",
           "entry_zone": null,
-          "stop_loss": 11292.92,
-          "target_1": 13213.8,
-          "target_2": 14070.25,
+          "stop_loss": 11297.28,
+          "target_1": 13291.56,
+          "target_2": 14153.05,
           "indicators": {
-            "Upper Band": 12970.52,
-            "Middle Band": 12428.9,
-            "Lower Band": 11887.28,
-            "Bandwidth": 8.72,
-            "Avg Bandwidth (20)": 15.89,
-            "RSI (14)": 51.6
+            "Upper Band": 12969.93,
+            "Middle Band": 12430.9,
+            "Lower Band": 11891.87,
+            "Bandwidth": 8.67,
+            "Avg Bandwidth (20)": 16.43,
+            "RSI (14)": 53.1
           }
         }
       },
       "notes": "BUY signal detected \u2014 cement sector momentum",
-      "run_at": "2026-12-09T23:12:46.414952+05:30",
+      "run_at": "2026-12-10T05:16:31.524792+05:30",
       "best_entry_zone": [
-        11896.98,
-        12235.0
+        11883.18,
+        12307.0
       ],
-      "best_stop_loss": 11302.13,
-      "best_target_1": 13213.8,
-      "best_target_2": 14070.25,
+      "best_stop_loss": 11289.02,
+      "best_target_1": 13291.56,
+      "best_target_2": 14153.05,
       "llm_verdict": {
         "verdict": "BULLISH",
         "confidence": "HIGH",
-        "reasoning": "UltraTech is showing strong technical resilience with RSI in the optimal entry zone and price holding well above its 50-day EMA, supported by an impending Bollinger squeeze that signals a breakout. Fundamentally, robust infrastructure spending and rural housing demand in India continue to drive volume growth and pricing power for the sector leader.",
-        "market_context": "India's infrastructure push and sustained construction activity provide a strong macroeconomic tailwind for the cement sector.",
-        "generated_at": "2026-12-09T17:42:50.249239+00:00"
+        "reasoning": "UltraTech Cement shows strong technical momentum, trading comfortably above its 50-day EMA with a supportive RSI and an imminent Bollinger squeeze indicating a looming breakout. Fundamentally, India's robust infrastructure push and rural housing demand continue to drive volume growth, supporting a sustained upward trajectory despite a recent MACD death cross.",
+        "market_context": "Strong government infrastructure spending and rising real estate demand continue to propel the Indian cement sector.",
+        "generated_at": "2026-12-09T23:46:32.456524+00:00"
       }
     },
     {
       "ticker": "TITAN.NS",
       "display_name": "Titan",
-      "last_price": 4765.8,
-      "day_change_pct": -1.3,
-      "overall_signal": "\ud83d\udfe2 STRONG BUY",
+      "last_price": 4828.7,
+      "day_change_pct": 3.43,
+      "overall_signal": "\ud83d\udfe1 WATCH",
       "strategy_results": {
         "rsi_ema": {
-          "signal": "BUY",
-          "reason": "RSI 54.5 in entry zone (40\u201355) and price above EMA50 (4687.52)",
+          "signal": "WATCH",
+          "reason": "RSI 58.4 elevated, price above EMA20 (4687.31) \u2014 wait for pullback",
           "entry_zone": [
-            4687.52,
-            4765.8
+            4687.31,
+            4828.7
           ],
-          "stop_loss": 4453.15,
-          "target_1": 5147.06,
-          "target_2": 5480.67,
+          "stop_loss": 4450.11,
+          "target_1": 5215.0,
+          "target_2": 5553.01,
           "indicators": {
-            "RSI (14)": 54.5,
-            "EMA 20": 4694.78,
-            "EMA 50": 4687.52,
-            "Price vs EMA20": "+71.02",
-            "Price vs EMA50": "+78.28"
+            "RSI (14)": 58.4,
+            "EMA 20": 4687.31,
+            "EMA 50": 4684.33,
+            "Price vs EMA20": "+141.39",
+            "Price vs EMA50": "+144.37"
           }
         },
         "macd": {
-          "signal": "BUY",
-          "reason": "MACD golden cross \u2014 histogram positive (1.7429)",
-          "entry_zone": [
-            4718.14,
-            4765.8
-          ],
-          "stop_loss": 4527.51,
-          "target_1": 5147.06,
-          "target_2": 5480.67,
-          "indicators": {
-            "MACD Line": 11.4392,
-            "Signal Line": 9.6963,
-            "Histogram": 1.7429,
-            "Prev Histogram": -3.4588,
-            "Crossover": "Golden \u25b2"
-          }
-        },
-        "bollinger": {
-          "signal": "WATCH",
-          "reason": "Bollinger squeeze \u2014 bandwidth 9.97 below avg 16.83 (breakout imminent)",
-          "entry_zone": null,
-          "stop_loss": 4272.77,
-          "target_1": 5147.06,
-          "target_2": 5480.67,
-          "indicators": {
-            "Upper Band": 4969.53,
-            "Middle Band": 4733.59,
-            "Lower Band": 4497.66,
-            "Bandwidth": 9.97,
-            "Avg Bandwidth (20)": 16.83,
-            "RSI (14)": 54.5
-          }
-        },
-        "volume_surge": {
-          "signal": "NEUTRAL",
-          "reason": "Volume 1.4x avg \u2014 no surge",
+          "signal": "AVOID",
+          "reason": "MACD death cross \u2014 line below signal (5.8017 < 9.2606)",
           "entry_zone": null,
           "stop_loss": null,
           "target_1": null,
           "target_2": null,
           "indicators": {
-            "Today Volume": "1.6M",
-            "20D Avg Volume": "1.1M",
-            "Volume Ratio": "1.4x",
-            "Day Change": "-1.30%"
+            "MACD Line": 5.8017,
+            "Signal Line": 9.2606,
+            "Histogram": -3.4588,
+            "Prev Histogram": -18.0079,
+            "Crossover": "Death \u25bc"
+          }
+        },
+        "bollinger": {
+          "signal": "WATCH",
+          "reason": "Bollinger squeeze \u2014 bandwidth 11.12 below avg 17.26 (breakout imminent)",
+          "entry_zone": null,
+          "stop_loss": 4257.62,
+          "target_1": 5215.0,
+          "target_2": 5553.01,
+          "indicators": {
+            "Upper Band": 5009.41,
+            "Middle Band": 4745.56,
+            "Lower Band": 4481.7,
+            "Bandwidth": 11.12,
+            "Avg Bandwidth (20)": 17.26,
+            "RSI (14)": 58.4
+          }
+        },
+        "volume_surge": {
+          "signal": "NEUTRAL",
+          "reason": "Volume 1.7x avg \u2014 no surge",
+          "entry_zone": null,
+          "stop_loss": null,
+          "target_1": null,
+          "target_2": null,
+          "indicators": {
+            "Today Volume": "2.1M",
+            "20D Avg Volume": "1.2M",
+            "Volume Ratio": "1.7x",
+            "Day Change": "+3.43%"
           }
         }
       },
       "notes": "BUY signal detected \u2014 jewellery + watches consumer play",
-      "run_at": "2026-12-09T23:12:54.587770+05:30",
-      "best_entry_zone": [
-        4687.52,
-        4765.8
-      ],
-      "best_stop_loss": 4453.15,
-      "best_target_1": 5147.06,
-      "best_target_2": 5480.67,
+      "run_at": "2026-12-10T05:16:36.663325+05:30",
+      "best_entry_zone": null,
+      "best_stop_loss": null,
+      "best_target_1": null,
+      "best_target_2": null,
       "llm_verdict": {
         "verdict": "BULLISH",
-        "confidence": "HIGH",
-        "reasoning": "Titan presents a compelling entry as the stock trades comfortably above its 50-day EMA with a positive MACD crossover and a tight Bollinger band squeeze signaling an imminent breakout. Fundamentally, strong urban discretionary demand and structural market share gains in its jewellery and watches segments provide robust support for further upside.",
-        "market_context": "Indian consumer discretionary demand remains resilient amid steady domestic macroeconomic growth and festive season tailwinds.",
-        "generated_at": "2026-12-09T17:43:02.487859+00:00"
+        "confidence": "MEDIUM",
+        "reasoning": "While short-term indicators show a mixed picture with a MACD death cross and an elevated RSI of 58.4, the Bollinger squeeze signals an imminent breakout above the 20-day EMA support of \u20b94,687.31. Fundamentally, Titan's dominant market share in organized jewellery and watches underpins strong long-term growth despite current technical consolidation.",
+        "market_context": "Indian discretionary retail demand remains resilient, supported by steady wedding and festive season buying trends.",
+        "generated_at": "2026-12-09T23:46:37.553095+00:00"
       }
     },
     {
       "ticker": "RELIANCE.NS",
       "display_name": "RELIANCE",
-      "last_price": 1324.9,
-      "day_change_pct": -0.17,
+      "last_price": 1327.1,
+      "day_change_pct": -0.89,
       "overall_signal": "\ud83d\udfe2 BUY SIGNAL",
       "strategy_results": {
         "rsi_ema": {
           "signal": "BUY",
-          "reason": "RSI 49.2 in entry zone (40\u201355) and price above EMA50 (1304.78)",
+          "reason": "RSI 49.8 in entry zone (40\u201355) and price above EMA50 (1303.96)",
           "entry_zone": [
-            1304.78,
-            1324.9
+            1303.96,
+            1327.1
           ],
-          "stop_loss": 1239.54,
-          "target_1": 1430.89,
-          "target_2": 1523.64,
+          "stop_loss": 1238.76,
+          "target_1": 1433.27,
+          "target_2": 1526.16,
           "indicators": {
-            "RSI (14)": 49.2,
-            "EMA 20": 1337.41,
-            "EMA 50": 1304.78,
-            "Price vs EMA20": "-12.51",
-            "Price vs EMA50": "+20.12"
+            "RSI (14)": 49.8,
+            "EMA 20": 1338.73,
+            "EMA 50": 1303.96,
+            "Price vs EMA20": "-11.63",
+            "Price vs EMA50": "+23.14"
           }
         }
       },
       "notes": "",
-      "run_at": "2026-12-09T23:13:06.897504+05:30",
+      "run_at": "2026-12-10T05:16:41.728184+05:30",
       "best_entry_zone": [
-        1304.78,
-        1324.9
+        1303.96,
+        1327.1
       ],
-      "best_stop_loss": 1239.54,
-      "best_target_1": 1430.89,
-      "best_target_2": 1523.64,
+      "best_stop_loss": 1238.76,
+      "best_target_1": 1433.27,
+      "best_target_2": 1526.16,
       "llm_verdict": {
         "verdict": "BULLISH",
         "confidence": "MEDIUM",
-        "reasoning": "Reliance Industries is showing positive technical momentum with the RSI at 49.2 and the stock holding comfortably above its 50-day EMA of \u20b91,304.78. Fundamentally, the conglomerate's diverse growth drivers across retail, digital services via Jio, and traditional O2C energy segments provide robust long-term support for continued accumulation.",
-        "market_context": "The broader Indian equities market remains resilient, underpinned by steady domestic institutional inflows and robust growth in consumption and digital infrastructure sectors.",
-        "generated_at": "2026-12-09T17:43:11.639317+00:00"
+        "reasoning": "Reliance Industries remains structurally strong, supported by robust growth across its telecom, retail, and energy verticals. Technically, the stock is trading comfortably above its 50-day EMA with an RSI of 49.8, indicating a healthy consolidation phase and an attractive entry zone for medium-term upside.",
+        "market_context": "The broader Indian market remains resilient, with strong domestic institutional inflows underpinning large-cap index heavyweights.",
+        "generated_at": "2026-12-09T23:46:42.761184+00:00"
       }
     },
     {
       "ticker": "HINDCOPPER.NS",
       "display_name": "HINDCOPPER",
-      "last_price": 402.6,
-      "day_change_pct": -0.4,
+      "last_price": 404.2,
+      "day_change_pct": -0.85,
       "overall_signal": "\ud83d\udd34 AVOID",
       "strategy_results": {
         "rsi_ema": {
           "signal": "AVOID",
-          "reason": "Price below EMA50 (435.10)",
+          "reason": "Price below EMA50 (436.42)",
           "entry_zone": null,
           "stop_loss": null,
           "target_1": null,
           "target_2": null,
           "indicators": {
-            "RSI (14)": 39.9,
-            "EMA 20": 414.54,
-            "EMA 50": 435.1,
-            "Price vs EMA20": "-11.94",
-            "Price vs EMA50": "-32.50"
+            "RSI (14)": 40.7,
+            "EMA 20": 415.79,
+            "EMA 50": 436.42,
+            "Price vs EMA20": "-11.59",
+            "Price vs EMA50": "-32.22"
           }
         },
         "breakout": {
           "signal": "AVOID",
-          "reason": "Price 46.7% below 52w high \u20b9755.97 \u2014 far from breakout",
+          "reason": "Price 46.5% below 52w high \u20b9755.97 \u2014 far from breakout",
           "entry_zone": null,
           "stop_loss": null,
           "target_1": null,
           "target_2": null,
           "indicators": {
             "52W High": 755.97,
-            "% From High": "46.7%",
-            "Today Volume": "2.0M",
-            "20D Avg Volume": "4.9M",
-            "Volume Ratio": "0.4x"
+            "% From High": "46.5%",
+            "Today Volume": "3.2M",
+            "20D Avg Volume": "5.0M",
+            "Volume Ratio": "0.7x"
           }
         },
         "macd": {
           "signal": "WATCH",
-          "reason": "MACD above signal but histogram shrinking (0.0475) \u2014 momentum fading",
+          "reason": "MACD above signal but histogram shrinking (0.1410) \u2014 momentum fading",
           "entry_zone": null,
-          "stop_loss": 382.47,
-          "target_1": 434.81,
+          "stop_loss": 383.99,
+          "target_1": 436.54,
           "target_2": null,
           "indicators": {
-            "MACD Line": -8.3756,
-            "Signal Line": -8.4231,
-            "Histogram": 0.0475,
-            "Prev Histogram": 0.141,
+            "MACD Line": -8.2939,
+            "Signal Line": -8.4349,
+            "Histogram": 0.141,
+            "Prev Histogram": 0.2382,
             "Crossover": "Golden \u25b2"
           }
         },
         "bollinger": {
           "signal": "NEUTRAL",
-          "reason": "Price \u20b9402.60 within bands (391.60\u2013443.95), RSI 39.9",
+          "reason": "Price \u20b9404.20 within bands (393.42\u2013444.87), RSI 40.7",
           "entry_zone": null,
           "stop_loss": null,
           "target_1": null,
           "target_2": null,
           "indicators": {
-            "Upper Band": 443.95,
-            "Middle Band": 417.78,
-            "Lower Band": 391.6,
-            "Bandwidth": 12.53,
-            "Avg Bandwidth (20)": 13.31,
-            "RSI (14)": 39.9
+            "Upper Band": 444.87,
+            "Middle Band": 419.15,
+            "Lower Band": 393.42,
+            "Bandwidth": 12.27,
+            "Avg Bandwidth (20)": 13.79,
+            "RSI (14)": 40.7
           }
         }
       },
       "notes": "",
-      "run_at": "2026-12-09T23:13:15.958535+05:30",
+      "run_at": "2026-12-10T05:16:46.902751+05:30",
       "best_entry_zone": null,
       "best_stop_loss": null,
       "best_target_1": null,
       "best_target_2": null,
       "llm_verdict": {
         "verdict": "BEARISH",
-        "confidence": "MEDIUM",
-        "reasoning": "Hindustan Copper is struggling below key moving averages with fading MACD momentum, reflecting broader consolidation in base metals. While long-term domestic infrastructure demand remains a fundamental tailwind, the stock's significant drawdown from its 52-week high and weak RSI indicate near-term downside risks.",
-        "market_context": "Base metals sector faces volatility amid fluctuating global commodity demand and domestic margin pressures.",
-        "generated_at": "2026-12-09T17:43:17.313366+00:00"
+        "confidence": "HIGH",
+        "reasoning": "HINDCOPPER trades significantly below its 50-day EMA and 52-week high, with fading MACD momentum confirming persistent medium-term weakness. Fundamentally, while copper demand remains supported by energy transition trends, volatile base metal prices and high input costs continue to pressure the company's margins.",
+        "market_context": "The Indian metals and mining sector faces global demand uncertainties, particularly from China's uneven industrial recovery.",
+        "generated_at": "2026-12-09T23:46:47.821519+00:00"
       }
     },
     {
       "ticker": "AVALON.NS",
       "display_name": "Avalon",
-      "last_price": 2167.2,
-      "day_change_pct": -2.29,
+      "last_price": 2218.0,
+      "day_change_pct": 8.4,
       "overall_signal": "\u26aa NEUTRAL",
       "strategy_results": {
         "rsi_ema": {
           "signal": "WATCH",
-          "reason": "RSI 59.9 elevated, price above EMA20 (1982.70) \u2014 wait for pullback",
+          "reason": "RSI 63.1 elevated, price above EMA20 (1963.28) \u2014 wait for pullback",
           "entry_zone": [
-            1982.7,
-            2167.2
+            1963.28,
+            2218.0
           ],
-          "stop_loss": 1911.8,
-          "target_1": 2340.58,
-          "target_2": 2492.28,
+          "stop_loss": 1905.8,
+          "target_1": 2395.44,
+          "target_2": 2550.7,
           "indicators": {
-            "RSI (14)": 59.9,
-            "EMA 20": 1982.7,
-            "EMA 50": 2012.42,
-            "Price vs EMA20": "+184.50",
-            "Price vs EMA50": "+154.78"
+            "RSI (14)": 63.1,
+            "EMA 20": 1963.28,
+            "EMA 50": 2006.1,
+            "Price vs EMA20": "+254.72",
+            "Price vs EMA50": "+211.90"
           }
         },
         "macd": {
           "signal": "NEUTRAL",
-          "reason": "MACD 22.3239 \u2014 no crossover signal",
+          "reason": "MACD 7.8550 \u2014 no crossover signal",
           "entry_zone": null,
           "stop_loss": null,
           "target_1": null,
           "target_2": null,
           "indicators": {
-            "MACD Line": 22.3239,
-            "Signal Line": -27.1639,
-            "Histogram": 49.4878,
-            "Prev Histogram": 47.3909,
+            "MACD Line": 7.855,
+            "Signal Line": -39.5359,
+            "Histogram": 47.3909,
+            "Prev Histogram": 35.4845,
             "Crossover": "Golden \u25b2"
           }
         },
         "bollinger": {
           "signal": "NEUTRAL",
-          "reason": "Price \u20b92167.20 within bands (1621.50\u20132230.47), RSI 59.9",
+          "reason": "Price \u20b92218.00 within bands (1625.62\u20132195.18), RSI 63.1",
           "entry_zone": null,
           "stop_loss": null,
           "target_1": null,
           "target_2": null,
           "indicators": {
-            "Upper Band": 2230.47,
-            "Middle Band": 1925.98,
-            "Lower Band": 1621.5,
-            "Bandwidth": 31.62,
-            "Avg Bandwidth (20)": 25.05,
-            "RSI (14)": 59.9
+            "Upper Band": 2195.18,
+            "Middle Band": 1910.4,
+            "Lower Band": 1625.62,
+            "Bandwidth": 29.81,
+            "Avg Bandwidth (20)": 24.76,
+            "RSI (14)": 63.1
           }
         },
         "volume_surge": {
           "signal": "NEUTRAL",
-          "reason": "Volume 0.5x avg \u2014 no surge",
+          "reason": "Volume 2.0x avg \u2014 no surge",
           "entry_zone": null,
           "stop_loss": null,
           "target_1": null,
           "target_2": null,
           "indicators": {
-            "Today Volume": "239K",
-            "20D Avg Volume": "445K",
-            "Volume Ratio": "0.5x",
-            "Day Change": "-2.29%"
+            "Today Volume": "870K",
+            "20D Avg Volume": "427K",
+            "Volume Ratio": "2.0x",
+            "Day Change": "+8.40%"
           }
         }
       },
       "notes": "",
-      "run_at": "2026-12-09T23:13:21.625303+05:30",
+      "run_at": "2026-12-10T05:16:51.953807+05:30",
       "best_entry_zone": null,
       "best_stop_loss": null,
       "best_target_1": null,
       "best_target_2": null,
       "llm_verdict": {
-        "verdict": "NEUTRAL",
+        "verdict": "BULLISH",
         "confidence": "MEDIUM",
-        "reasoning": "Avalon Technologies trades comfortably above its 20-day EMA with an elevated RSI of 59.9, suggesting a healthy medium-term uptrend despite a slight intraday pullback on sub-average volume. While strong secular growth in EMS (Electronics Manufacturing Services) supports fundamentals, the lack of immediate momentum triggers and proximity to upper Bollinger resistance warrant a wait-and-watch approac",
-        "market_context": "The Indian EMS sector benefits from robust 'China-plus-one' manufacturing tailwinds and domestic capital goods demand.",
-        "generated_at": "2026-12-09T17:43:22.528645+00:00"
+        "reasoning": "Avalon Technologies is showing strong momentum with an 8.40% daily gain and trading above its 20-day EMA of \u20b91,963.28, supported by robust fundamental tailwinds in EMS and precision manufacturing. Although the RSI at 63.1 suggests a short-term consolidation or minor pullback may occur, the broader structural uptrend and solid order book keep the outlook positive.",
+        "market_context": "Indian electronics manufacturing services (EMS) sector benefits from robust domestic demand, China+1 supply chain shifts, and government PLI schemes.",
+        "generated_at": "2026-12-09T23:46:52.944888+00:00"
       }
     }
   ]
